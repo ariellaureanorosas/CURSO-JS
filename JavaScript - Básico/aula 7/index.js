@@ -1,0 +1,16 @@
+//String, Number, Undefined, Null, Boolean, Symbol
+const nome = "Ariel"; //string
+const nome1 = "Ariel"; //string
+const nome2 = `Ariel`; //string
+const num1 = 10; //number
+const num2 = 10.52; //number
+let nomeAluno; //undefined -> não aponta pra local nenhuma na memória
+const sobrenomeAluno = null // Nulo -> não aponta pra local nenhum na memória
+const boolean = true // Boolean = true ou false (lógico)
+
+let a = 2
+const b = a
+console.log(a,b)// (2,2)
+
+a = 3
+console.log(a,b)// (3,2)

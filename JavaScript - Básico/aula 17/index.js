@@ -1,0 +1,2 @@
+//DADOS PRIMITIVOS (IMUTÁVEIS): STRING,NUMBER, BOOLEAN, UNDEFINED, NULL (BIGINT, SYMBOL) -> são copiados
+//REFERÊNCIA (MUTÁVEL): - ARRAYS, OBJECTS, FUNCTION -> apontam para o mesmo lugar(referência) na memória

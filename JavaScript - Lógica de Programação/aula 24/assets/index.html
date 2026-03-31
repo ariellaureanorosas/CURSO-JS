@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modelo</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <section class="container">
+      <h1>Calculadora IMC</h1>
+      <div id="info">
+        <p>Grau de obesidade:</p>
+        <ul>
+          <li>IMC abaixo de 18,5: abaixo do peso.</li>
+          <li>IMC entre 18,5 e 24,9: peso normal.</li>
+          <li>IMC entre 25 e 29,9: sobrepeso.</li>
+          <li>IMC entre 30 e 34,9: obesidade grau I.</li>
+          <li>IMC entre 35 e 39,9: obesidade grau II.</li>
+          <li>IMC acima de 40: obesidade grau III. </li>
+        </ul>
+      </div>
+      <form action="" id="formulario">
+        <label for="peso">Peso</label>
+        <input type="text" id="peso" />
+        <label for="altura">Altura</label>
+        <input type="text" id="altura" />
+        <button type="submit">CALCULAR</button>
+      </form>
+      <div id="resultado"></div>
+    </section>
+    <script src="js/main.js"></script>
+  </body>
+</html>

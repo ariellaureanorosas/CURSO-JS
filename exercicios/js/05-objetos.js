@@ -1,0 +1,75 @@
+// ============================================
+// EXERCÍCIO 1: Criar Objeto
+// ============================================
+// Crie um objeto "pessoa" com as propriedades:
+//   - nome: seu nome
+//   - idade: sua idade
+//   - cidade: sua cidade
+// Exemplo: { nome: "João", idade: 25, cidade: "São Paulo" }
+
+// seu código aqui:
+
+
+// ============================================
+// EXERCÍCIO 2: Acessar Propriedades
+// ============================================
+// Dado o objeto carro, imprima cada propriedade
+// Exemplo de saída:
+//   Marca: Toyota
+//   Modelo: Corolla
+//   Ano: 2022
+//   Cor: prata
+
+const carro = {
+  marca: "Toyota",
+  modelo: "Corolla",
+  ano: 2022,
+  cor: "prata"
+};
+
+// seu código aqui:
+
+
+// ============================================
+// EXERCÍCIO 3: Objeto Calculadora
+// ============================================
+// Crie um objeto com métodos para:
+//   - somar(a, b) → a + b
+//   - subtrair(a, b) → a - b
+//   - multiplicar(a, b) → a * b
+//   - dividir(a, b) → a / b
+// Exemplo: calculadora.somar(10, 5) → 15
+
+const calculadora = {
+  // seu código aqui
+};
+
+
+// ============================================
+// EXERCÍCIO 4: Array de Objetos
+// ============================================
+// Crie um array com 3 alunos, cada um com:
+//   - nome: nome do aluno
+//   - nota: nota do aluno (0-10)
+// Depois calcule a média das notas
+// Exemplo: [{nome: "Ana", nota: 8}, {nome: "Bob", nota: 7}, {nome: "Carlos", nota: 9}]
+// Média esperada: 8
+
+// seu código aqui:
+
+
+// ============================================
+// EXERCÍCIO 5: Contar Propriedades
+// ============================================
+// Conte quantas propriedades um objeto tem
+// Exemplo: contarPropriedades({a: 1, b: 2, c: 3}) → 3
+
+function contarPropriedades(obj) {
+  // seu código aqui
+}
+
+
+// Testes:
+console.log("Calculadora 10 + 5:", calculadora.somar(10, 5));
+console.log("Média dos alunos:", /* sua variável */);
+console.log("Propriedades do carro:", contarPropriedades(carro));
