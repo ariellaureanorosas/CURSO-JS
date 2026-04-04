@@ -8,7 +8,11 @@
 // Exemplo: { nome: "João", idade: 25, cidade: "São Paulo" }
 
 // seu código aqui:
-
+const Pessoa = {
+  nome: "Ariel",
+  idade: 18,
+  cidade: "Camaragibe",
+};
 
 // ============================================
 // EXERCÍCIO 2: Acessar Propriedades
@@ -24,11 +28,14 @@ const carro = {
   marca: "Toyota",
   modelo: "Corolla",
   ano: 2022,
-  cor: "prata"
+  cor: "prata",
 };
 
 // seu código aqui:
 
+// for (const chaves in carro) {
+//   console.log(`${chaves}: ${carro[chaves]}`)
+// }
 
 // ============================================
 // EXERCÍCIO 3: Objeto Calculadora
@@ -41,9 +48,25 @@ const carro = {
 // Exemplo: calculadora.somar(10, 5) → 15
 
 const calculadora = {
-  // seu código aqui
+  Calcular(valor1, valor2, operacao) {
+    if (typeof valor1 !== "number" || typeof valor2 !== "number")
+      return "Defina valores corretos";
+    switch (operacao) {
+      case "+":
+        return valor1 + valor2;
+      case "-":
+        return valor1 - valor2;
+      case "*":
+        return valor1 * valor2;
+      case "/":
+        return valor1 / valor2;
+      default:
+        return "Defina uma operação Especifica";
+    }
+  },
 };
 
+console.log(calculadora.Calcular(20, 10, '-'));
 
 // ============================================
 // EXERCÍCIO 4: Array de Objetos
@@ -57,7 +80,6 @@ const calculadora = {
 
 // seu código aqui:
 
-
 // ============================================
 // EXERCÍCIO 5: Contar Propriedades
 // ============================================
@@ -68,8 +90,7 @@ function contarPropriedades(obj) {
   // seu código aqui
 }
 
-
 // Testes:
-console.log("Calculadora 10 + 5:", calculadora.somar(10, 5));
-console.log("Média dos alunos:", /* sua variável */);
-console.log("Propriedades do carro:", contarPropriedades(carro));
+// console.log("Calculadora 10 + 5:", calculadora.somar(10, 5));
+// console.log("Média dos alunos:", /* sua variável */);
+// console.log("Propriedades do carro:", contarPropriedades(carro));
