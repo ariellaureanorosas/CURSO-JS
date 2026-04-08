@@ -104,11 +104,9 @@ function media (alunos){
 // Conte quantas propriedades um objeto tem
 // Exemplo: contarPropriedades({a: 1, b: 2, c: 3}) → 3
 
-function contarPropriedades(obj) {
-  // seu código aqui
-}
+const objetos = {a: 1, b: 2, c: 3, d: 4}
+contarPropriedades(objetos)
 
-// Testes:
-// console.log("Calculadora 10 + 5:", calculadora.somar(10, 5));
-// console.log("Média dos alunos:", /* sua variável */);
-// console.log("Propriedades do carro:", contarPropriedades(carro));
+function contarPropriedades(obj) {
+  console.log(Object.keys(obj).length)
+}
