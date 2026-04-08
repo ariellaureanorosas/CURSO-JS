@@ -80,6 +80,24 @@ console.log(calculadora.Calcular(20, 10, '-'));
 
 // seu código aqui:
 
+const alunos = [
+  {nome: 'Ariel', nota: 10},
+  {nome: 'Laureano', nota: 8},
+  {nome: 'Rosas', nota: 6}
+]
+
+media(alunos)
+
+function media (alunos){
+  let soma = 0
+  for (let index = 0; index < alunos.length; index++) {
+    soma += alunos[index].nota
+  }
+
+  const mediaCalculada = soma / alunos.length
+  console.log(mediaCalculada)
+}
+
 // ============================================
 // EXERCÍCIO 5: Contar Propriedades
 // ============================================
